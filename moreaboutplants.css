@@ -1,0 +1,110 @@
+:root {
+    --fonte-title: "Montserrat", arial, sans-serif;
+    --fonte-padrao: "Poppins", arial, sans-serif;
+    --principal-color: #4bd200;
+    --color-destaque: #87ff47c7;
+    --color-selection: #b0ff85bb;
+    --color-background: rgba(211, 211, 211, 0.384);
+    --padrao-before-text: bold 18px var(--fonte-title);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-background);
+}
+
+p::selection {
+    background-color: var(--color-selection);
+}
+
+.secundary-conteiner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-self: center;
+    width: 100%;
+    height: auto;
+    max-width: 50%;
+    background-color: #fff;
+    padding: 10px;
+    margin: 1rem 0;
+    border-radius: 20px;
+    font-family: var(--fonte-padrao);
+}
+
+.secundary-conteiner .div-img-plant {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 1rem;
+    border-bottom: solid 1px var(--color-background);
+}
+
+.secundary-conteiner .img-plant {
+    object-fit: cover;
+}
+
+.secundary-conteiner p {
+    margin: 10px 0 0 10px;
+}
+
+.secundary-conteiner p::after {
+    content: ".";
+}
+
+.secundary-conteiner .common-name::before {
+    content: "Nome Comun: ";
+    font: var(--padrao-before-text);
+}
+
+.secundary-conteiner .family::before {
+    content: "Familia: ";
+    font: var(--padrao-before-text);
+}
+
+.secundary-conteiner .genus::before {
+    content: "Genus: ";
+    font: var(--padrao-before-text);
+}
+
+.secundary-conteiner .cultivacao::before {
+    content: "Cultivação: ";
+    font: var(--padrao-before-text);
+}
+
+.secundary-conteiner .species-epithet::before {
+    content: "Epíteto Da Espécie: ";
+    font: var(--padrao-before-text);
+}
+
+.secundary-conteiner .hybrid::before {
+    content: "Híbrido: ";
+    font: var(--padrao-before-text);
+}
+
+.secundary-conteiner .subspecies::before {
+    content: "Subspecies: ";
+    font: var(--padrao-before-text);
+}
+
+.secundary-conteiner .others-names::before {
+    content: "Outro(s) Nome(s): ";
+    font: var(--padrao-before-text);
+}
+
+.secundary-conteiner .scientific-names::before {
+    content: "Outro(s) Nome(s) Scientificos: ";
+    font: var(--padrao-before-text);
+}
+
+@media (max-width: 600px) {
+    .secundary-conteiner {
+        max-width: 90%;
+    }
+}
