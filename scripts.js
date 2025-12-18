@@ -16,7 +16,7 @@ buttonSearch.addEventListener("click", () => {
 })
 inputSearch.addEventListener("keydown", (event) => {
     if (inputSearch.value === "") {
-        errorText.style.display = "block"
+        errorText.style.display = "flex"
     } else {
         errorText.style.display = "none"
         if (event.key === 'Enter') {
@@ -36,7 +36,7 @@ async function searchPlant(plant) {
         divLoader.style.display = "none"
     } catch (erro) {
         divLoader.style.display = "none"
-        errorText.style.display = "block"
+        errorText.style.display = "flex"
     }
 }
 
@@ -116,4 +116,5 @@ btnVoltarTopo.addEventListener("click", function () {
         top: 0,
         behavior: 'smooth'
     })
+
 })
